@@ -1,0 +1,65 @@
+// ====================
+// VARIABLES SASS
+// ====================
+
+@use "sass:color"; // IMPORTANTE para color.adjust()
+$color-principal: #3498db;
+$color-secundario: #2ecc71;
+$fuente: Arial, sans-serif;
+$tamano-titulo: 2rem;
+$espaciado: 20px;
+
+// ====================
+// ESTILOS DEL BODY Y HEADER
+// ====================
+body {
+  font-family: $fuente;
+  margin: 0;
+  padding: 0;
+  background-color: color.adjust($color-principal, $lightness: 40%);
+
+  header {
+    background-color: $color-principal;
+    padding: $espaciado;
+
+    h1 {
+      font-size: $tamano-titulo;
+      color: white;
+    }
+  }
+
+  main {
+    padding: $espaciado;
+
+    p {
+      color: $color-secundario;
+    }
+  }
+}
+
+// ====================
+// INTERPOLACIÓN CON @each
+// ====================
+$secciones: header, main;
+
+@each $seccion in $secciones {
+  #{$seccion} {
+    border: 2px solid $color-secundario;
+    margin: 10px 0;
+    padding: 10px;
+  }
+}
+
+// ====================
+// OTRO CASO DE INTERPOLACIÓN
+// ====================
+$colores: principal #3498db, secundario #2ecc71;
+
+@each $nombre, $color in $colores {
+  .bg-#{$nombre} {
+    background-color: $color;
+    color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+}

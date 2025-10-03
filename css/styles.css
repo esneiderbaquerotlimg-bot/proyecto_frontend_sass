@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(225.2719665272, 239.9163179916, 249.7280334728);
+}
+body header {
+  background-color: #3498db;
+  padding: 20px;
+}
+body header h1 {
+  font-size: 2rem;
+  color: white;
+}
+body main {
+  padding: 20px;
+}
+body main p {
+  color: #2ecc71;
+}
+
+header {
+  border: 2px solid #2ecc71;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+main {
+  border: 2px solid #2ecc71;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.bg-principal {
+  background-color: #3498db;
+  color: white;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.bg-secundario {
+  background-color: #2ecc71;
+  color: white;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+/*# sourceMappingURL=styles.css.map */
