@@ -22,9 +22,9 @@ Puedes ver el video completo en YouTube en el siguiente enlace:
 ---
 
 ## 🧑‍💻 Autor
-**Julián Esneider Baquero**  
-Estudiante de Ingeniería de Sistemas – 4° Semestre  
-Universidad Unipanamericana
+**Julian Esneider Gutierrez Baquero**  
+Estudiante de Ingeniería de Software – 4° Semestre  
+Fundacion Universitaria Compensar
 
 ---
 
